@@ -1,0 +1,180 @@
+---
+title: "Interactive Penguins"
+---
+
+This notebook explores measurements of penguins from three species living on islands in Antarctica's Palmer Archipelago. The code blocks run in your browser. To explore, change the settings at the top of the blocks below (marked *Settings*) and re-run them.
+
+```{r}
+library(dplyr)
+
+# Model: bill depth vs bill length, pooled and within species
+mod_dat <- penguins |> filter(!is.na(bill_len), !is.na(bill_dep))
+fit_pooled  <- lm(bill_dep ~ bill_len, data = mod_dat)
+fit_species <- lm(bill_dep ~ bill_len + species, data = mod_dat)
+fit_inter   <- lm(bill_dep ~ bill_len * species, data = mod_dat)
+
+cat("Pooled slope:\n"); print(round(summary(fit_pooled)$coefficients["bill_len", ], 4))
+cat("\nSlope within species (common slope model):\n"); print(summary(fit_species)$coefficients)
+cat("\n95% CI for the within-species slope:\n"); print(round(confint(fit_species)["bill_len", ], 3))
+cat("\nF tests: does adding species help? Do slopes differ by species?\n")
+print(anova(fit_pooled, fit_species, fit_inter))
+cat("\nR-squared: pooled", round(summary(fit_pooled)$r.squared, 3),
+    "| with species", round(summary(fit_species)$r.squared, 3), "\n")
+```
+
+```{r}
+library(ggplot2)
+
+# Test the model: residual checks, robust CI and 10-fold cross-validation
+res <- data.frame(fitted = fitted(fit_species), resid = resid(fit_species), species = mod_dat$species)
+print(shapiro.test(res$resid))
+print(fligner.test(resid ~ species, data = res))   # equal spread across species?
+
+# Heteroskedasticity-robust (HC3) CI for the slope
+X <- model.matrix(fit_species); e <- resid(fit_species); h <- hatvalues(fit_species)
+B <- solve(crossprod(X))
+se_hc3 <- sqrt(diag(B %*% crossprod(X * (e / (1 - h))) %*% B))["bill_len"]
+cat("Robust 95% CI for slope:", round(coef(fit_species)["bill_len"] + c(-1.96, 1.96) * se_hc3, 3), "\n")
+
+# Out-of-sample error of each model
+set.seed(1)
+folds <- sample(rep(1:10, length.out = nrow(mod_dat)))
+cv_rmse <- sapply(list(pooled = bill_dep ~ bill_len, species = bill_dep ~ bill_len + species), function(f) {
+  err <- unlist(lapply(1:10, function(k) {
+    fit <- lm(f, data = mod_dat[folds != k, ])
+    mod_dat$bill_dep[folds == k] - predict(fit, mod_dat[folds == k, ])
+  }))
+  sqrt(mean(err^2))
+})
+cat("\n10-fold CV RMSE (mm):\n"); print(round(cv_rmse, 2))
+
+ggplot(res, aes(fitted, resid, colour = species)) +
+  geom_point(alpha = 0.7) +
+  geom_hline(yintercept = 0, linetype = 2) +
+  labs(title = "Residuals vs fitted: bill_dep ~ bill_len + species",
+       x = "Fitted bill depth (mm)", y = "Residual (mm)")
+```
+
+## 1\. Load and inspect the data
+
+This block loads the data and gives the columns short names. Then it prints the structure, the missing values per column and the count of penguins per species and island.
+
+```{r}
+library(dplyr)
+library(ggplot2)
+
+# Built-in in recent R versions; otherwise fall back to the palmerpenguins package
+penguins <- tryCatch(
+  as.data.frame(datasets::penguins),
+  error = function(e) {
+    library(palmerpenguins)
+    as.data.frame(palmerpenguins::penguins)
+  }
+)
+
+# Use one set of short column names whichever source was used
+old <- c("bill_length_mm", "bill_depth_mm", "flipper_length_mm", "body_mass_g")
+new <- c("bill_len", "bill_dep", "flipper_len", "body_mass")
+idx <- match(old, names(penguins))
+names(penguins)[idx[!is.na(idx)]] <- new[!is.na(idx)]
+
+str(penguins)
+cat("\nMissing values per column:\n")
+print(colSums(is.na(penguins)))
+cat("\nPenguins per species and island:\n")
+print(table(penguins$species, penguins$island))
+```
+
+## 2\. Summary by group
+
+Averages of the four body measurements for each species and sex. *Settings:* change `group_vars` to, for example, `"island"` or `c("species", "island")`.
+
+```{r}
+# Settings
+group_vars <- c("species", "sex")
+
+penguins |>
+  filter(!is.na(sex)) |>
+  group_by(across(all_of(group_vars))) |>
+  summarise(
+    n = n(),
+    bill_len = round(mean(bill_len, na.rm = TRUE), 1),
+    bill_dep = round(mean(bill_dep, na.rm = TRUE), 1),
+    flipper_len = round(mean(flipper_len, na.rm = TRUE), 1),
+    body_mass = round(mean(body_mass, na.rm = TRUE)),
+    .groups = "drop"
+  ) |>
+  as.data.frame() |>
+  print()
+```
+
+## 3\. Relationship between two measurements
+
+A scatter plot of any two measurements, coloured by a grouping variable, with a straight-line fit per group. *Settings:* choose `x_var` and `y_var` from `bill_len`, `bill_dep`, `flipper_len` and `body_mass`. Choose `color_by` from `species`, `island` and `sex`. Use `species_keep` to filter species.
+
+```{r}
+# Body
+species_keep_v2 <- "Gentoo"
+```
+
+```{r}
+# Settings
+x_var <- "flipper_len"
+y_var <- "body_mass"
+color_by <- "species"
+species_keep <- c("Adelie", "Chinstrap", "Gentoo")
+
+dat <- penguins |>
+  filter(species %in% species_keep_v2) |>
+  filter(!is.na(.data[[x_var]]), !is.na(.data[[y_var]]), !is.na(.data[[color_by]]))
+
+ggplot(dat, aes(x = .data[[x_var]], y = .data[[y_var]], colour = .data[[color_by]])) +
+  geom_point(alpha = 0.7) +
+  geom_smooth(method = "lm", se = FALSE) +
+  labs(
+    title = paste(y_var, "vs", x_var),
+    x = x_var, y = y_var, colour = color_by
+  )
+```
+
+## 4\. Distribution of one measurement
+
+Density curves of one measurement, split by group and optionally across a second variable. *Settings:* change `var`, `fill_by` and `facet_by` (use `NULL` for no facets).
+
+```{r}
+# Settings
+var <- "body_mass"
+fill_by <- "species"
+facet_by <- "sex"   # or NULL
+
+dat <- penguins |>
+  filter(!is.na(.data[[var]]), !is.na(.data[[fill_by]]))
+if (!is.null(facet_by)) dat <- dat |> filter(!is.na(.data[[facet_by]]))
+
+p <- ggplot(dat, aes(x = .data[[var]], fill = .data[[fill_by]])) +
+  geom_density(alpha = 0.5) +
+  labs(title = paste("Distribution of", var), x = var, y = "Density", fill = fill_by)
+
+if (!is.null(facet_by)) p <- p + facet_wrap(vars(.data[[facet_by]]))
+p
+```
+
+## 5\. Correlations within species
+
+Pooling species can hide or reverse trends, so this block computes the correlations between the four measurements separately for one species. *Settings:* change `species_choice`, or set it to `NULL` to pool all species and compare.
+
+```{r}
+# Settings
+species_choice <- "Adelie"   # or NULL for all species
+
+num_vars <- c("bill_len", "bill_dep", "flipper_len", "body_mass")
+dat <- penguins
+if (!is.null(species_choice)) dat <- dat |> filter(species == species_choice)
+
+cat("Correlations for:", ifelse(is.null(species_choice), "all species", species_choice), "\n")
+print(round(cor(dat[, num_vars], use = "complete.obs"), 2))
+```
+
+Within Adelie penguins, all four measurements are positively correlated. Body mass has the strongest links to bill depth (0.58) and bill length (0.55), and a somewhat weaker link to flipper length (0.47). Bill length and bill depth have a moderate positive correlation of 0.39: Adelie penguins with longer bills also tend to have deeper ones. Keep this value in mind when you pool all species in the next step.
+
+Try setting `species_choice` to `NULL`. Compare the bill length–bill depth correlation across all species with the correlation inside each species. This is a classic example of Simpson's paradox.
