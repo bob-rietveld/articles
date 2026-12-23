@@ -19,10 +19,15 @@ library(tidyverse)
 ## Data Exploration
 
 ```{r}
-ggplot(data = mtcars, aes(x = factor(cyl), y = mpg)) +
-  theme_bw() +
+cars <- mtcars |>
+  as_tibble(rownames = "car") |>
+  mutate(cyl = factor(cyl))
+
+cars |>
+  ggplot(aes(x = cyl, y = mpg)) +
   geom_violin() +
-  geom_point()
+  geom_point() +
+  labs(x = "Cylinders", y = "Fuel economy (mpg)")
 ```
 
 ## Analysis
@@ -32,15 +37,45 @@ We can use tabs to organize content!
 ### Main results
 
 ```{r}
-m <- lm(mpg ~ factor(cyl), data = mtcars)
-summary(m)
+m <- lm(mpg ~ cyl, data = cars)
+m
 ```
 
 ### Model checks
 
 ```{r}
-plot(m)
+diagnostics <- broom::augment(m)
+
+# Residuals vs fitted
+diagnostics |>
+  ggplot(aes(x = .fitted, y = .resid)) +
+  geom_hline(yintercept = 0, linetype = "dashed") +
+  geom_point() +
+  labs(x = "Fitted values", y = "Residuals")
+
+# Normal Q-Q
+diagnostics |>
+  ggplot(aes(sample = .std.resid)) +
+  stat_qq() +
+  stat_qq_line() +
+  labs(x = "Theoretical quantiles", y = "Standardised residuals")
+
+# Scale-location
+diagnostics |>
+  ggplot(aes(x = .fitted, y = sqrt(abs(.std.resid)))) +
+  geom_point() +
+  geom_smooth(se = FALSE) +
+  labs(x = "Fitted values", y = "√|Standardised residuals|")
+
+# Residuals vs leverage
+diagnostics |>
+  ggplot(aes(x = .hat, y = .std.resid)) +
+  geom_hline(yintercept = 0, linetype = "dashed") +
+  geom_point() +
+  labs(x = "Leverage", y = "Standardised residuals")
 ```
+
+Use ggplot for all charts.
 
 ## Reproducibility
 
