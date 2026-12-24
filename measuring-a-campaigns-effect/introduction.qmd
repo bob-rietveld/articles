@@ -1,0 +1,5 @@
+---
+title: "Introduction"
+---
+
+[CausalImpact](https://google.github.io/CausalImpact/) estimates the causal effect of an intervention on a time series. It fits a Bayesian structural time-series model to the period *before* the intervention, using control series that the intervention did not affect, and predicts what would have happened *after* it without the intervention. The gap between observed and predicted values is the estimated effect.

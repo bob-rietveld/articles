@@ -1,0 +1,74 @@
+---
+title: "Exploring the penguins dataset"
+---
+
+The first block loads the penguins data (measurements of three species on three islands) and summarises the four body measurements per species, with the number of birds and the share of missing values.
+
+```{r}
+library(dplyr)
+library(ggplot2)
+
+if (exists("penguins", where = "package:datasets")) {
+  penguins <- datasets::penguins
+} else {
+  library(palmerpenguins)
+  penguins <- palmerpenguins::penguins |>
+    rename(bill_len = bill_length_mm, bill_dep = bill_depth_mm,
+           flipper_len = flipper_length_mm, body_mass = body_mass_g)
+}
+
+penguins |>
+  group_by(Species = species) |>
+  summarise(
+    Birds = n(),
+    `Mean bill length (mm)` = mean(bill_len, na.rm = TRUE),
+    `Mean bill depth (mm)` = mean(bill_dep, na.rm = TRUE),
+    `Mean flipper length (mm)` = mean(flipper_len, na.rm = TRUE),
+    `Mean body mass (g)` = mean(body_mass, na.rm = TRUE)
+  )
+```
+
+Next, compare any two measurements. Pick the variables for the horizontal and vertical axes, and choose whether to show a linear trend per species.
+
+```{r}
+# Horizontal axis
+x_var <- "flipper_len"
+```
+
+```{r}
+# Vertical axis
+y_var <- "bill_dep"
+```
+
+```{r}
+# Show trend line per species
+show_trend <- FALSE
+```
+
+```{r}
+#| interactive: true
+p <- ggplot(penguins, aes(x = .data[[x_var]], y = .data[[y_var]], colour = species)) +
+  geom_point(alpha = 0.7, na.rm = TRUE) +
+  labs(
+    title = paste(y_var, "against", x_var, "by species"),
+    x = x_var, y = y_var, colour = "Species"
+  )
+
+if (show_trend) {
+  p <- p + geom_smooth(method = "lm", se = FALSE, formula = y ~ x, na.rm = TRUE)
+}
+p
+```
+
+Finally, the distribution of the vertical-axis variable for each species, split by sex.
+
+```{r}
+penguins |>
+  filter(!is.na(sex)) |>
+  ggplot(aes(x = species, y = .data[[y_var]], fill = sex)) +
+  geom_boxplot(na.rm = TRUE) +
+  labs(
+    title = paste("Distribution of", y_var, "by species and sex"),
+    x = "Species", y = y_var, fill = "Sex"
+  )
+```

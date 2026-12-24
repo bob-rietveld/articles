@@ -1,0 +1,7 @@
+---
+title: "What the results show"
+---
+
+Before the campaign, the model's predictions track observed sales closely and the daily effect hovers around zero, which supports using the control series as a counterfactual. After the campaign starts, observed sales average `r round(impact$summary$Actual[1], 1)` units a day against a predicted `r round(impact$summary$Pred[1], 1)` without it: an effect of `r round(impact$summary$AbsEffect[1], 1)` units a day (95% interval `r round(impact$summary$AbsEffect.lower[1], 1)` to `r round(impact$summary$AbsEffect.upper[1], 1)`), or `r round(100 * impact$summary$RelEffect[1], 1)`%. Over the 30 days, that adds up to about `r round(impact$summary$AbsEffect[2])` extra units. The model recovers the 10 units a day we built into the data. `summary(impact, "report")` gives the same conclusions as a written report.
+
+The estimate is only as good as its assumptions: the control series must not be affected by the campaign, and its relation to sales must stay the same after the campaign starts.

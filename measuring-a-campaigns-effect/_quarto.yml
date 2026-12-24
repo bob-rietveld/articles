@@ -1,0 +1,19 @@
+project:
+  type: book
+book:
+  title: Measuring a campaign's effect
+  subtitle: Running a Book
+  author: Bob Rietveld
+  chapters:
+    - index.qmd
+    - part: section-1.qmd
+      chapters:
+        - simulated-data.qmd
+        - fitting-the-model.qmd
+        - introduction.qmd
+        - exploring-the-penguins-dataset.qmd
+    - part: Section 2
+      chapters:
+        - plotting-the-results-with-ggplot2.qmd
+        - next-chapter.qmd
+        - what-the-results-show.qmd

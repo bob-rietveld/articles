@@ -1,0 +1,31 @@
+---
+title: "Plotting the results with ggplot2"
+---
+
+`plot(impact)` gives a ready-made figure; here we rebuild it with ggplot2 from `impact$series`, which holds the observed values, predictions, effects and their intervals for each day.
+
+```{r}
+impact_df <- as_tibble(impact$series) |>
+  mutate(date = zoo::index(impact$series))
+
+panels <- bind_rows(
+  impact_df |> transmute(date, panel = "Observed vs. predicted", observed = response,
+                         estimate = point.pred, lower = point.pred.lower, upper = point.pred.upper),
+  impact_df |> transmute(date, panel = "Daily effect", observed = NA_real_,
+                         estimate = point.effect, lower = point.effect.lower, upper = point.effect.upper),
+  impact_df |> transmute(date, panel = "Cumulative effect", observed = NA_real_,
+                         estimate = cum.effect, lower = cum.effect.lower, upper = cum.effect.upper)
+) |>
+  mutate(panel = factor(panel, levels = c("Observed vs. predicted", "Daily effect", "Cumulative effect")))
+
+ggplot(panels, aes(date)) +
+  geom_ribbon(aes(ymin = lower, ymax = upper), fill = "steelblue", alpha = 0.2) +
+  geom_line(aes(y = observed), colour = "black", na.rm = TRUE) +
+  geom_line(aes(y = estimate), colour = "steelblue", linetype = "dashed") +
+  geom_hline(data = \(d) filter(d, panel != "Observed vs. predicted"), aes(yintercept = 0), colour = "grey50") +
+  geom_vline(xintercept = post_period[1], linetype = "dotted", colour = "grey30") +
+  facet_wrap(~panel, ncol = 1, scales = "free_y") +
+  labs(x = NULL, y = "Sales (units)",
+       title = "Estimated effect of the campaign on daily sales",
+       subtitle = "Black: observed; dashed blue: estimate with 95% interval; dotted: campaign start")
+```

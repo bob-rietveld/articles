@@ -1,0 +1,35 @@
+---
+title: "Simulated data"
+---
+
+We simulate 100 days of sales for a product, plus a control series (for example, sales of a comparable product in a market without the campaign). A campaign starts on day 71 and adds about 10 units a day.
+
+```{r}
+library(CausalImpact)
+library(tidyverse)
+
+set.seed(42)
+n_days <- 100
+intervention_day <- 71
+
+control <- 100 + arima.sim(model = list(ar = 0.999), n = n_days)
+sales <- 1.2 * control + rnorm(n_days)
+sales[intervention_day:n_days] <- sales[intervention_day:n_days] + 10
+
+sales_data <- tibble(
+  date = seq(as.Date("2026-01-01"), by = "day", length.out = n_days),
+  sales = as.numeric(sales),
+  control = as.numeric(control)
+)
+
+pre_period <- as.Date(c("2026-01-01", "2026-03-11"))
+post_period <- as.Date(c("2026-03-12", "2026-04-10"))
+
+sales_data |>
+  pivot_longer(c(sales, control), names_to = "series", values_to = "units") |>
+  ggplot(aes(date, units, colour = series)) +
+  geom_line() +
+  geom_vline(xintercept = post_period[1], linetype = "dotted") +
+  labs(x = NULL, y = "Daily sales (units)", colour = NULL,
+       title = "Treated and control series", subtitle = "Dotted line: campaign start")
+```

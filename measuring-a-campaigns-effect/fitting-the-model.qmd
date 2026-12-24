@@ -1,0 +1,24 @@
+---
+title: "Fitting the model"
+---
+
+CausalImpact takes a `zoo` series whose first column is the response and whose other columns are controls, plus the pre- and post-intervention periods.
+
+```{r}
+sales_zoo <- zoo::zoo(cbind(y = sales_data$sales, x1 = sales_data$control), sales_data$date)
+impact <- CausalImpact(sales_zoo, pre_period, post_period)
+
+impact_summary <- impact$summary |>
+  as_tibble(rownames = "Statistic") |>
+  transmute(
+    Statistic,
+    `Observed (units)` = Actual,
+    `Predicted without campaign (units)` = Pred,
+    `Effect (units)` = AbsEffect,
+    `Effect 95% lower` = AbsEffect.lower,
+    `Effect 95% upper` = AbsEffect.upper,
+    `Relative effect (%)` = 100 * RelEffect,
+    `Posterior tail probability` = p
+  )
+impact_summary
+```
