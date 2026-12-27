@@ -1,0 +1,51 @@
+---
+title: "The Starting Line"
+---
+
+## 4\. Build Less
+
+Conventional wisdom says to beat competitors by one-upping them: more features, more money, more people. That is an expensive, defensive way to work, and it leaves you following rather than leading.
+
+Try underdoing them instead. Solve the simple problems and leave the hairy ones to everyone else. Less means fewer features, fewer options, fewer people, fewer meetings and fewer promises.
+
+## 5\. What's Your Problem?
+
+A great way to start is to solve a problem of your own. You are the target audience, so you know what matters, and many others probably share the problem.
+
+Basecamp began this way. As a design firm, we updated client project sites by hand until they went stale. The tools we tried either didn't do what we needed or were bloated with things we didn't, so we built our own. Solving your own problem also brings passion, and passion is contagious.
+
+Dave Thomas of The Pragmatic Programmers notes that developers guess their way through hundreds of small decisions, and that those guesses build up like debt. Open source developers are their own users, so they already know most of the answers. David Greiner built Campaign Monitor out of the same kind of frustration, and thousands of designers were using it within six months.
+
+## 6\. Fund Yourself
+
+Treat outside money as plan B. Investors want their money back quickly, and cashing in can start to trump building something good. Hardware is cheap, and plenty of infrastructure software is free.
+
+Ask what you could do with three people instead of ten, \$20k instead of \$100k, or three months instead of six. Limits like these make you creative and get the idea into the world sooner. Within a month or two of launch you should know whether you are onto something, and backing out is far easier without investors.
+
+Jake Walker, who started one company with investors and one without, found that the trouble was not raising the money but the expectations that came with it.
+
+## 7\. Fix Time and Budget, Flex Scope
+
+To launch on time and on budget, keep both fixed and scale back the scope. Trying to hold all three rarely works, and quality usually pays for it.
+
+The approach has three benefits:
+
+- **Prioritization:** you must decide what really belongs in the first release.
+- **Reality:** you set expectations you can meet at a high level of quality.
+- **Flexibility:** you can adapt to what you learn while building.
+
+You can always add things later. A great product that is smaller than planned beats a mediocre one full of holes.
+
+## 8\. Have an Enemy
+
+Sometimes the best way to know what your app should be is to know what it shouldn't be. Our enemy for Basecamp was Microsoft Project and the top-down style it stood for. We saw project management as communication, with everyone, clients included, taking responsibility. For Backpack, the enemy was rigid structure.
+
+An enemy also gives you a clear marketing message, because people understand products by comparison and enjoy taking sides. Seth Godin adds that you shouldn't try to outdo a rival's story. Tell a different one.
+
+Just don't become obsessed. Study the competition too closely and you will limit your own thinking.
+
+## 9\. It Shouldn't be a Chore
+
+The less your app feels like a chore to build, the better it will be. Keep it small enough to enjoy. If it doesn't excite you, or you are only in it to cash out, people will notice.
+
+Designer Khoi Vinh observes that indifference shows in a product as clearly as enthusiasm does, however attractive the design.

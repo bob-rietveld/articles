@@ -1,0 +1,31 @@
+---
+title: "The Organization"
+---
+
+## 36\. Unity
+
+When design, development, copywriting, support and marketing sit in separate silos, people see only their own corner of the app. Integrate the team as much as you can. Have copywriters work with designers, and make sure developers see support queries. Better still, hire people who can wear several hats.
+
+## 37\. Alone Time
+
+Our team of five is spread across four cities and eight time zones, which leaves only four or five hours a day when everyone is working together. We get the most done in the other hours.
+
+Long uninterrupted stretches let you get in the zone. Like REM sleep, it takes time to reach, and an interruption sends you back to the start. Joel Spolsky notes that a one-minute question can cost half an hour of productivity.
+
+So make half the day alone time, in one continuous block, with no instant messages, calls or meetings.
+
+## 38\. Meetings Are Toxic
+
+Meetings usually arise because a concept isn't clear enough. Simplify it, then settle it by email or chat. Meetings break up the day, deal in abstractions, convey little information per minute, drift off subject and require preparation that people rarely do.
+
+When you really must have one:
+
+- Set a 30-minute timer, and stop when it rings.
+- Invite as few people as possible.
+- Never meet without a clear agenda.
+
+The Ganssle Group explains why bigger teams meet more: two people have one communication path, three have three, and four have six. Its remedy is small, independent teams.
+
+## 39\. Seek and Celebrate Small Victories
+
+Motivation matters most in software development, and long release cycles kill it. Quick wins keep it alive. If you are in the middle of a months-long cycle, set aside a day every week or two and ask what you could release in four hours. It might be a small feature, better help text or a form with fewer fields.

@@ -1,0 +1,39 @@
+---
+title: "Staffing"
+---
+
+## 40\. Hire Less and Hire Later
+
+Even with access to 100 of the best people, hiring them all at once is a bad idea. You can't absorb that many into a coherent culture. Look for another way first: is the work really necessary, or could software or a change of practice handle it?
+
+If you must hire, know exactly who you need and what pain they will relieve. Fred Brooks's law warns that adding people to a late software project makes it later. Joel Spolsky adds that many mediocre programmers never produce what a few great ones can.
+
+## 41\. Kick the Tires
+
+A portfolio is one thing, and working with someone is another. Before hiring, we give people a small project to see how they handle it and how they communicate. Even 20 to 40 hours will show whether the fit is right, and it saves both sides trouble if it isn't.
+
+## 42\. Actions, Not Words
+
+Degrees, résumés and references say little about a programmer. Open source lets you judge someone's actual work over a long period:
+
+- **Quality of work:** the specifics of their skills and practices
+- **Cultural perspective:** the values behind their decisions
+- **Passion:** whether they give the craft their free time
+- **Completion:** whether they get things out the door
+- **Social match:** how they behave under stress and over time
+
+We hire only programmers we know through open source. We found Jamis by following his releases and his part in the Ruby community.
+
+## 43\. Get Well Rounded Individuals
+
+Small teams can't afford narrow specialists. You need designers who can write, programmers who understand design, and people who can all talk to customers. Small teams also change direction often, so look for people who learn and adjust quickly.
+
+## 44\. You Can't Fake Enthusiasm
+
+A happy, average employee is better than a disgruntled expert. Look for someone who is excited by what you are building, can be trusted to work alone, and has perhaps suffered at a bigger, slower company.
+
+Eric Stephens suggests noticing how many questions candidates ask. Passionate programmers want to understand the problem.
+
+## 45\. Wordsmiths
+
+If you are choosing between candidates for any position, hire the better writer. Good writers know how to communicate, put themselves in someone else's shoes, know what to omit and think clearly. Those qualities carry over into code, design and email.

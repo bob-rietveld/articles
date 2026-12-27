@@ -1,0 +1,55 @@
+---
+title: "Feature Selection"
+---
+
+## 21\. Half, Not Half-Assed
+
+Put in every decent idea and you get a half-assed version of your product. Build half a product that is excellent instead. Take what you think it should be, cut it in half, and then do it again.
+
+Basecamp started with only the messages section, the heart of the app. Milestones and to-do lists came later, guided by real use rather than hunches.
+
+## 22\. It Just Doesn't Matter
+
+What makes a product great is working out what matters and leaving out the rest. When Campfire launched, people asked why it stamped the time only every five minutes, had no bold or colored text, and didn't show a count of the people in the room. Our answer was the same each time: it just doesn't matter. The features would have been nice, but not essential.
+
+The best designers and programmers aren't those with the nimblest fingers. They are the ones who can tell what doesn't matter.
+
+## 23\. Start With No
+
+Saying yes to a feature is like adopting a child: you must take it through design, implementation and testing, and then you are stuck with it. So every request meets a no, or at least a \"not now,\" including our own. Only when a request keeps coming back do we take a closer look.
+
+If customers complain, remind them that they like the app because it doesn't do a hundred other things. Derek Sivers recalls Steve Jobs telling a room of record label people that innovation means saying no to all but the most crucial features.
+
+## 24\. Hidden Costs
+
+A feature that survives the first no still has hidden costs. Watch especially for features that lead to more features. A meetings tab in Basecamp sounds simple until you consider locations, times, rooms, invitations, calendar integration, help pages, screenshots and the terms of service.
+
+For every new feature you need to:
+
+1. Say no, and make the feature prove its value. If the answer is still no, stop here.
+2. Sketch the screens, then design them.
+3. Code it.
+4. Test and tweak, several times over.
+5. Check the help text, product tour, marketing copy and terms of service.
+6. Check whether it breaks any promises or affects pricing.
+7. Launch, and hold your breath.
+
+## 25\. Can You Handle It?
+
+Build only what you can manage. An affiliate program needs accounting and payouts, so perhaps credit against membership fees would do. You may not be able to give away 1 GB of space just because Google does. Promises are easy to make and hard to keep, so be sure you can sustain them organizationally, strategically and financially.
+
+## 26\. Human Solutions
+
+Don't force conventions on people. Give them just enough to solve their problems their own way, then get out of the way.
+
+Ta-da List deliberately had no due dates, categories or assignments. People simply typed \"(due: April 7, 2006)\" or \"\[Books\]\" in front of an item. That isn't ideal, but it is infinitely flexible, and building for those cases would have made the tool less useful for everyone else.
+
+## 27\. Forget Feature Requests
+
+Customers will bury you in requests, and you should want to hear them. Most of what we add starts that way. But don't store or manage them: read them, throw them away and forget them. The important ones will keep coming back.
+
+We once tracked every major Basecamp request on a list, with a mark for each repeat. We never looked at it again, because customers reminded us daily of what mattered. Even a popular request isn't an obligation if it doesn't fit your vision.
+
+## 28\. Hold the Mayo
+
+Most surveys ask what people want added. Ask the opposite too: What would you remove? What don't you use? What gets in your way? Sometimes the biggest favor you can do customers is to leave something out.

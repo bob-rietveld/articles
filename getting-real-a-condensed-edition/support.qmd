@@ -1,0 +1,37 @@
+---
+title: "Support"
+---
+
+## 77\. Feel The Pain
+
+Restaurants often have chefs wait tables so the kitchen understands the customers. Software teams should do the same. Don't outsource support or wall it off from development. The people who build the product should hear the complaints.
+
+At Basecamp, the people who build the product answer the support emails. Customers get better answers, and we stay in touch with their problems. Statistics are no substitute for their voices. Campaign Monitor works this way too, with two people handling almost all development, support and marketing.
+
+## 78\. Zero Training
+
+Nobody needs a manual for Google or Amazon, so aim for the same. Keep the product simple, and put inline help and FAQs where people are likely to get confused.
+
+Customers who uploaded a new logo to Basecamp sometimes kept seeing the old one because of browser caching. We added a link explaining the fix next to the upload form, and the five emails a day about it stopped.
+
+## 79\. Answer Quick
+
+People are used to canned replies that arrive days later, if at all, so a quick and thoughtful answer sets you apart. During business hours, we answer 90% of support emails within 90 minutes.
+
+Even without a perfect answer, say something. An honest, prompt reply often turns anger into politeness. Michael Reining says BlinkList answers every customer email, usually within an hour, and that its developers take part in the forums.
+
+## 80\. Tough Love
+
+If we added everything customers asked for, nobody would want our products. Basecamp would be stuffed with time tracking, billing, calendars, chat and wikis. Yet the top request in our surveys is to keep it simple.
+
+We also chose not to support Internet Explorer 5, giving up 7% of the market to serve the other 93% better. You have to act as a filter, and sometimes that will annoy people. You also have to love your product, which is hard if it is full of things you don't believe in.
+
+## 81\. In Fine Forum
+
+Forums and group chat let customers help one another and save you time. Ours are mainly a place for the community to share tips, requests and stories, and we drop in now and then. You will be surprised how much people want to help.
+
+## 82\. Publicize Your Screwups
+
+When something goes wrong, tell people, even if they never noticed. Basecamp once went down for a few hours in the middle of the night. 99% of customers never knew, but we posted a notice anyway.
+
+Be open, and don't hide behind spin. Customers will usually give you some breathing room if they know you're honest. Release bad news all at once, and let good news trickle out slowly.

@@ -1,0 +1,5 @@
+---
+title: "Introduction"
+---
+
+*Getting Real* is Basecamp's book about a smaller, faster way to build a successful web application. This edition condenses all 91 chapters, in their original order. \"We\" is the Basecamp team throughout, and ideas from guest contributors are credited by name.

@@ -1,0 +1,49 @@
+---
+title: "Interface Design"
+---
+
+## 46\. Interface First
+
+Programming is the most expensive part of an app and the hardest to change, so design first. A paper sketch costs almost nothing, and HTML is easy to modify or throw out. Besides, the interface is your product: it is what people see, and if you slap it on at the end, the gaps will show.
+
+Josh Williams drew about 75 percent of Blinksale's interface in one evening with an orange pen. The design later helped him estimate the work, excited his developer and kept extra features out. If a feature had no place in the design, it wasn't added.
+
+## 47\. Epicenter Design
+
+Start with what the page can't live without. On a blog post page, that is the post itself, not the sidebar, header or comment form. Finish it, then move to the second most important element, then the third.
+
+The traditional approach builds the frame first and pours the content into whatever space remains, which leaves the top priority for last.
+
+## 48\. Three State Solution
+
+Design every screen for three states:
+
+- **Regular:** everything works and the app is full of data.
+- **Blank:** someone is using it for the first time, before entering data.
+- **Error:** something has gone wrong.
+
+You will spend most of your time on the first. Don't neglect the other two.
+
+## 49\. The Blank Slate
+
+Designers work with screens full of data, but new customers begin with none. That empty screen is your first impression, and it is where people decide whether the app is worthwhile.
+
+A good blank slate offers quick tutorials and help, shows a sample of the filled-in page, explains how to get started and answers the obvious questions: What is this page? What do I do now? How will it look when it's full? John Gruber credits Steve Jobs with understanding this. The first run may be a thousandth of the overall experience, but it is the most important one.
+
+## 50\. Get Defensive
+
+Things will go wrong however carefully you design and test. Defensive design is like defensive driving: keep looking for the trouble spots that confuse and frustrate people. An app may work well 90% of the time, but customers won't forget being abandoned when they needed help.
+
+## 51\. Context Over Consistency
+
+Should an action be a button or a link? Does every page need the same footer, or a search bar? It depends on the context. Give people what they need when they need it, and drop the rest. It is better to be right than consistent. Mark Hurst of Creative Good calls this \"intelligent inconsistency.\"
+
+## 52\. Copywriting is Interface Design
+
+If every pixel matters, so does every letter. Whether a button says Submit, Save or Create is a design decision. So is the choice between three sentences and five.
+
+Put yourself in the reader's place. Avoid jargon, acronyms and internal lingo, keep it short, and say no more than you need to.
+
+## 53\. One Interface
+
+Admin screens tend to look bad because the public side gets most of the attention. Rather than maintain two interfaces, build editing, adding and deleting into the regular one. With fewer screens to look after, each will turn out better.

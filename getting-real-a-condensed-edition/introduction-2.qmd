@@ -1,0 +1,39 @@
+---
+title: "Introduction"
+---
+
+## 1\. What is Getting Real
+
+Getting Real means skipping everything that merely represents the product, such as charts, schematics and wireframes, and building the product itself. It is about less: less mass, less software, fewer features, less paperwork. You stay small and agile, start with the screens people will actually use, and work backwards from there. Then you launch, tweak and keep improving.
+
+This works because it makes you deal with actual problems instead of your ideas about them. A functional spec offers only an illusion of agreement, while a web page is something everyone can see and use. It also suits the web, where software can change from day to day rather than shipping in a box every year or two.
+
+What you leave behind:
+
+- Timelines of months or years, and roadmaps that claim to predict the future
+- Speculative specs, scalability debates and endless preference options
+- Interminable meetings, needless paperwork and top-down hierarchy
+- The supposed need for dozens of employees
+- Outsourced support and unrealistic user testing
+
+Great software doesn't require a fortune, a huge team or a long development cycle. This book covers the ideas behind that claim, not code snippets. It is for entrepreneurs, designers, programmers and marketers, though much of it applies equally to starting a business, writing a book or recording an album.
+
+## 2\. About Basecamp
+
+Basecamp is a small team that makes simple, focused software for collaborating and getting organized. We think most software is too complex, so our products intentionally do less than the competition.
+
+- **Basecamp** replaces Gantt charts and stats-heavy spreadsheets with message boards, to-do lists, simple scheduling, collaborative writing and file sharing.
+- **HEY** is a ground-up reinvention of email.
+- **Ruby on Rails** is an open-source web framework that handles the busy work so developers can focus on their idea.
+
+The examples in this book also draw on **Backpack**, **Campfire**, **Writeboard** and **Ta-da List**.
+
+## 3\. Caveats, disclaimers, and other preemptive strikes
+
+**\"These techniques won't work for me.\"** They worked for us, but not every project is alike. If you are building a weapons system, a nuclear plant or a bank for millions, take more precautions. It isn't all or nothing either: a few of these ideas can fit almost anywhere.
+
+**\"You didn't invent that idea.\"** We don't claim to have. Many of these concepts have been around for a long time. We are describing how we work and what has succeeded for us.
+
+**\"You're too black and white.\"** We would rather be provocative than water everything down with \"it depends.\" Use your judgement about when to bend the rules.
+
+**\"This won't work inside my company.\"** Break into smaller units, pitch the approach as a low-risk test, and prove it on a small project. Or go stealth and let the results speak. The Start.com team did this inside Microsoft, under a boss who gave them cover. Its program manager, Sanaz Ahari, advises settling the foundations, shipping fewer but better features, and fixing minor bugs after release, because ideas that look great on paper often disappoint in practice.

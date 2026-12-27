@@ -1,0 +1,47 @@
+---
+title: "Priorities"
+---
+
+## 15\. What's the Big Idea?
+
+Before designing or coding, define what your app stands for. One sentence should be enough:
+
+| Product | Vision |
+| --- | --- |
+| Basecamp | Project management is communication |
+| Backpack | Bring life's loose ends together |
+| Campfire | Group chat over IM sucks |
+| Ta-da List | Competing with a post-it note |
+| Writeboard | Word is overkill |
+
+The vision settles later questions. Basecamp's is why we gave clients access and chose messages, comments and to-do lists over charts and reports. Dave Thomas and Andy Hunt did something similar for a debit card system, writing \"Err in favor of users\" on their whiteboard to guide the tricky decisions.
+
+## 16\. Ignore Details Early On
+
+We are crazy about details, but focusing on them too early brings stagnation, disagreement and delay. The headline font and the perfect shade of green can wait. Get things on the page, use them, and make sure they work.
+
+The details that matter will reveal themselves as you keep running into them. Patrick Lafleur compares it to drawing: get the proportions of the whole scene right, then work from large to small.
+
+## 17\. It's a Problem When It's a Problem
+
+Don't spend time on problems you don't have yet. You don't need to plan for 100,000 users if reaching them will take two years, or hire eight programmers if you need three today.
+
+We launched Basecamp without any way to bill customers. Billing ran monthly, so we had 30 days to work it out, and the deadline pushed us towards a simple solution. Make decisions just in time, when you have the information you need. If growth causes a rough patch, tell customers honestly.
+
+## 18\. Hire the Right Customers
+
+The customer is not always right. Decide who your app is for and focus on pleasing them, because trying to please everyone pleases no one.
+
+We aimed Basecamp's marketing at design firms, which attracted passionate customers who spread the word. David Greiner calls Campaign Monitor's focus on web designers the best decision the company made. It clarified which features to leave out and where to advertise.
+
+## 19\. Scale Later
+
+Will your app cope with millions of users? Wait until that happens. Most apps never get there, and overload is seldom all-or-nothing. By then you will also have real data about what needs fixing.
+
+Basecamp ran on a single server for its first year, a setup that took a week. There were a few problems, but customers didn't mind brief slowdowns as long as we were honest. Build a solid core product first. Getting to the point where you have to scale is the harder problem.
+
+## 20\. Make Opinionated Software
+
+Some people say software should be as flexible as possible. We disagree. The best software takes sides, because people are looking for an approach and not just features. If they don't share your vision, there are others to choose from.
+
+The original wiki is a good example. Ward Cunningham and friends stripped out most signs of who wrote what and when. That decision fostered a shared sense of community and was key to Wikipedia's success.

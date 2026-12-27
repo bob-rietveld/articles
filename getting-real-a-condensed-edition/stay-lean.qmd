@@ -1,0 +1,42 @@
+---
+title: "Stay Lean"
+---
+
+## 10\. Less Mass
+
+The more massive an object, the more energy it takes to change its direction. Businesses are no different.
+
+| Adds mass | Reduces mass |
+| --- | --- |
+| Long-term contracts and roadmaps | Just-in-time thinking |
+| Excess staff | Small teams of multi-taskers |
+| Permanent decisions | A culture where mistakes are easy to admit |
+| Thick process, meetings about meetings | Simplicity and pared-down interfaces |
+| Technology lock-in, proprietary formats | Open-source products, open data formats |
+| Inventory, physical or mental | Less code and fewer features |
+
+When a new technology or idea comes along, the lean company has switched while the heavy one is still discussing it. A light business can change its product, its message and, most importantly, its mind.
+
+## 11\. Lower Your Cost of Change
+
+The more expensive a change is, the less likely you are to make it. If competitors can change faster than you, you are in trouble. What takes a large organization weeks may take a small one a day, and no amount of cash or marketing buys that agility.
+
+Andrew Hunt of The Pragmatic Programmers connects this to emergence. Flocking birds can be simulated with as few as three simple rules, yet the behavior that results is rich and complex. Lock things down too early and you lose the chance for good solutions to appear on their own.
+
+## 12\. The Three Musketeers
+
+Build version 1.0 with three people: a developer, a designer and a \"sweeper\" who can move between both worlds. That is enough to get the work done while staying streamlined. It forces trade-offs early and keeps everyone in the loop.
+
+If three people can't build your first version, you need either different people or a smaller version. Steve McConnell explains why: communication paths grow in proportion to the square of the number of people.
+
+## 13\. Embrace Constraints
+
+There is never enough time, money or people, and that's a good thing. Constraints drive innovation and force focus.
+
+While building Basecamp we had a design firm to run, client work, a small team, no outside funding and a seven-hour time difference. So we broke big tasks into small ones, built less software and gave people just enough to solve their own problems. The distance kept our communication short and to the point.
+
+## 14\. Be Yourself
+
+Many small companies try to act big, as if size were a weakness to hide. In fact, being small lets you talk to customers directly, in plain language and a human voice. Inside the company, you can drop the formalities and multiple sign-offs and speak openly.
+
+Khoi Vinh advises being \"proudly, defiantly truthful\" about your size, since the customers you most want will find out anyway. Edward Knittel's company lists its team's mobile numbers on their business cards, and reports that no customer has ever abused it.

@@ -1,0 +1,33 @@
+---
+title: "Code"
+---
+
+## 54\. Less Software
+
+Twice the code makes software far more than twice as complex, because every addition, dependency and preference affects others. The answer is less software: restate a hard problem as a simple one. Solving 80% of the problem for 20% of the effort is a major win.
+
+Less software is easier to manage, cheaper to change, less buggy and needs less support. To get there:
+
+- Deal with today's problems, not predicted ones.
+- Say no to hard features unless they are essential.
+- Let an idea sit for a week before acting on it.
+- Encourage counteroffers, such as a one-hour version of a 12-hour feature.
+- Look for detours, such as changing the text on a screen instead of the code.
+
+## 55\. Optimize for Happiness
+
+A happy programmer is a productive one, who writes simple, readable code. So choose tools for the passion and pride they inspire, not only for industry standards or performance metrics. This matters most for the programming language. We found ours in Ruby, and built Rails in the same spirit.
+
+## 56\. Code Speaks
+
+Listen when your code pushes back. If a feature needs weeks and thousands of lines, there is probably a better way. When an easy path appears, take it, even if the result isn't quite what you had in mind. Martin Fowler advises taking complaints about hard-to-change code seriously, and giving people time to fix it.
+
+## 57\. Manage Debt
+
+Hacked-together code and so-so design are forms of debt. Taking some on is fine, and often necessary for moving fast. But recognize it, and regularly set aside time to pay it off. Otherwise you keep paying interest by fixing hacks and never reduce the principal.
+
+## 58\. Open Doors
+
+Don't lock customers in. Give them their data through RSS feeds, and offer APIs so that others can build on your product.
+
+It pays off. Chipt Productions used the Backpack API to build a Mac desktop widget, which some customers said was the key reason they used Backpack. Google Maps and Flickr have benefited from the same openness.

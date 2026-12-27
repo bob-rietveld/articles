@@ -1,0 +1,62 @@
+---
+title: "Promotion"
+---
+
+## 68\. Hollywood Launch
+
+Launch without any build-up and nobody will know. Release your app the way a studio releases a film:
+
+1. **Teaser, a few months ahead.** Drop hints, post a logo, collect email addresses and win over insiders with an exclusive look.
+2. **Preview, a few weeks ahead.** Show features and screenshots, explain the ideas behind the app, and give a few people \"golden tickets\" for early access.
+3. **Launch.** Email everyone who signed up, open the full site, encourage blogs to link to you, and keep posting about your progress.
+
+Blinksale put up a teaser page about six weeks before launch and invited a handful of testers about two weeks before. Shortly after launch, tens of thousands had visited and thousands had signed up. Josh Williams adds a warning: if you build buzz this way, the product had better deliver.
+
+## 69\. A Powerful Promo Site
+
+The best promotional tool is a great product, but you also need a strong site. Consider including:
+
+- an overview of the app and its benefits;
+- a tour, with screenshots and videos;
+- a manifesto explaining the ideas behind it;
+- case studies and testimonials;
+- a forum and a weblog;
+- pricing and signup.
+
+## 70\. Ride the Blog Wave
+
+Advertising is expensive, and measuring its effect can cost even more. A blog that offers useful advice as well as product news is a cheaper route.
+
+We promoted Basecamp on our own blog, *Signal vs. Noise*, and other popular bloggers helped spread the word. Ta-da List launched with a single post. A few weeks later it had been mentioned on over 200 blogs and had more than 12,000 signups. Backpack passed 10,000 within 24 hours.
+
+## 71\. Solicit Early
+
+Start collecting email addresses as soon as possible. A domain name, a logo and a sentence or two that hints at what the app will do are enough. By launch, you will have people waiting to hear from you.
+
+## 72\. Promote Through Education
+
+Teaching puts your name in front of people without a hard sell, and gives something back at the same time. Share tips, speak at conferences, run workshops, give interviews and write articles.
+
+Our post on the Yellow Fade Technique, a way to highlight a recently changed part of a page, drew thousands of views and introduced many readers to our products. Making Ruby on Rails open source earned goodwill, feedback and contributions from around the world.
+
+## 73\. Feature Food
+
+New or interesting features create buzz, because special interest groups love to talk about them. Using Ruby on Rails won Basecamp attention from developers. Its Ajax elements and RSS support drew notice too, and iCal integration earned coverage on Mac sites that would otherwise have ignored us.
+
+Small teams can adopt new ideas quickly, so use that advantage. Just don't add obscure technology only for the publicity.
+
+## 74\. Track Your Logs
+
+Check your logs to see who is talking about you, then join in. Thank people for links, leave comments and offer them early news. Collect the praise on a \"buzz\" page.
+
+Respond thoughtfully to criticism as well. Explaining why you did something, or conceding a good point, can turn a complainer into an evangelist.
+
+## 75\. Inline Upsell
+
+Don't stop selling at the marketing site. Point out upgrades inside the app, where people meet its limits. When someone with a free Basecamp account tries to upload a file, we explain why it isn't available and what upgrading offers. Existing customers are your best prospects.
+
+## 76\. Name Hook
+
+A name doesn't have to describe what the app does. That usually produces something generic. Basecamp beats Project Management Center, and Writeboard beats CollaborEdit.
+
+Choose something short, catchy and memorable, without a committee. If the exact domain is taken, add a few letters, as we did with backpackit.com and campfirenow.com.

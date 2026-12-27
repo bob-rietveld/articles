@@ -1,0 +1,34 @@
+---
+title: "Words"
+---
+
+## 59\. There's Nothing Functional about a Functional Spec
+
+Don't write a functional specification. Specs:
+
+- are fantasies, because an app isn't real until people build and use it;
+- appease everyone instead of forcing tough choices;
+- create an illusion of agreement, since people read the same words and picture different things;
+- demand the biggest decisions when you know the least;
+- invite too many features, because another bullet point costs nothing;
+- leave no room to change and reassess.
+
+Write a one-page story about what the app needs to do instead, in plain language and in no more than a day. If it needs more than a page, it's too complex. Then sketch the interface and build it in HTML. Everyone can agree on a screen they can click through. Linus Torvalds is blunter still: he has never seen a spec that was both big enough to be useful and accurate.
+
+## 60\. Don't Do Dead Documents
+
+Don't produce a document unless it will turn into something real. A wireframe that becomes the design is fine, but one that stops as a wireframe isn't worth making. If you need to explain something, prototype it. Gina Trapani has watched countless specifications gather dust unread while her team coded and talked.
+
+## 61\. Tell Me a Quick Story
+
+When you do need words to explain a feature, write a brief story about it, the way you would tell it in conversation. Describe the experience and leave out the technical details. The aim is to get a discussion going, and the tactics will follow as you build.
+
+## 62\. Use Real Words
+
+Lorem ipsum turns text into a shape, when it should be information that someone has to read or enter. Only real copy shows how long fields should be, how tables stretch and what the app truly looks like.
+
+Type real names and real cities into your forms, and type the password twice, just as your customers must. Filling fields with gibberish hides how the form feels to use.
+
+## 63\. Personify Your Product
+
+Think of your product as a person. Is it polite, stern, funny, serious, trusting? Choose its traits, then let them guide the copy, the interface and the features. Your product talks to customers 24 hours a day, so give it the right voice.

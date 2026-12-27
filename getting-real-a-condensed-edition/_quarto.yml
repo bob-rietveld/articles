@@ -1,0 +1,23 @@
+project:
+  type: book
+book:
+  title: "Getting Real: A Condensed Edition"
+  chapters:
+    - index.qmd
+    - introduction.qmd
+    - introduction-2.qmd
+    - the-starting-line.qmd
+    - stay-lean.qmd
+    - priorities.qmd
+    - feature-selection.qmd
+    - process.qmd
+    - the-organization.qmd
+    - staffing.qmd
+    - interface-design.qmd
+    - code.qmd
+    - words.qmd
+    - pricing-and-signup.qmd
+    - promotion.qmd
+    - support.qmd
+    - post-launch.qmd
+    - conclusion.qmd

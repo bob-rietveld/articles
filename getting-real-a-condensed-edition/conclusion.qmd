@@ -1,0 +1,13 @@
+---
+title: "Conclusion"
+---
+
+## 91\. Start Your Engines
+
+There has never been a better time to make great software with minimal resources. Three thoughts to finish:
+
+**Execution.** Everyone can have an idea. What sets you apart is how well you carry it out. Good writing, clean design, solid code and strong promotion all have to work together, so keep finding your weakest link and improving it.
+
+**People.** None of these ideas matter without the right people: those who are passionate, take pride in their craft and won't settle for less. When you find them, hold onto them.
+
+**More than software.** The same principles appear elsewhere. Special forces rely on small teams and rapid deployment. The White Stripes built their sound on two people and simple songs. The iPod left out the radio and voice recorder. Shakespeare reveled in the limits of the sonnet. Try these ideas in other parts of your life and see what happens.

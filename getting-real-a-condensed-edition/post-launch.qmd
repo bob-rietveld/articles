@@ -1,0 +1,39 @@
+---
+title: "Post-Launch"
+---
+
+## 83\. One Month Tuneup
+
+Issue a major update about 30 days after launch. It shows momentum, proves you are listening and brings a second wave of buzz. Knowing it is coming also lets you launch with just the core features. Backpack gained mobile access and tagging a few weeks after launch, because those were what customers wanted most.
+
+## 84\. Keep the Posts Coming
+
+Keep blogging after launch, at least once a week. Post FAQs, how-tos, tips, updates and press mentions. A blog shows that the product is alive and makes the company seem human, so keep the tone friendly and don't worry about sounding small. Gina Trapani notes that an abandoned product blog suggests an abandoned product.
+
+## 85\. Better, Not Beta
+
+An endless beta tells customers you aren't committed to a finished product, and passes the blame to them. Private betas are fine, but public ones are an excuse. Your product will never be perfect, so take responsibility for it and call it a release.
+
+## 86\. All Bugs Are Not Created Equal
+
+All software has bugs, and most are annoying rather than destructive. One that destroys your database needs fixing immediately, while one that looks slightly wrong can wait. Ask how many people are affected and how badly. Sometimes a new feature matters more than a fix.
+
+Don't look for someone to blame, or bugs will be hidden instead of discussed. And be straight with customers about what you will fix and when.
+
+## 87\. Ride Out the Storm
+
+Any change brings knee-jerk reactions, often negative. Wait out the first 24 to 48 hours before responding, since most people react before they have really tried the change. Remember that unhappy voices are louder than happy ones, and don't backpedal on a decision that was necessary but controversial.
+
+## 88\. Keep Up With the Joneses
+
+Subscribe to news feeds about your own product and your competitors, using company and product names as keywords. The news then comes to you.
+
+## 89\. Beware the Bloat Monster
+
+A product doesn't have to become more complicated as it matures. Sometimes it's fine to be a pencil and not a space pen that writes upside down.
+
+Makers of desktop software have to add features to sell a new version each year, and that is where bloat begins. With a subscription, you only need to keep providing a valuable service.
+
+## 90\. Go With the Flow
+
+A web app can change as you go, so accept that your first idea may not be your best. Flickr began as a multiplayer game called The Game Neverending, until its creators saw that the photo sharing was the better product. Be like a surfer: see where the big waves are breaking, and adjust.
