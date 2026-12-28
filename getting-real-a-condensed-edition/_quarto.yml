@@ -4,13 +4,17 @@ book:
   title: "Getting Real: A Condensed Edition"
   chapters:
     - index.qmd
-    - introduction.qmd
-    - introduction-2.qmd
-    - the-starting-line.qmd
-    - stay-lean.qmd
-    - priorities.qmd
-    - feature-selection.qmd
-    - process.qmd
+    - part: Opening
+      chapters:
+        - introduction.qmd
+        - introduction-2.qmd
+    - part: The Starting Line
+      chapters:
+        - the-starting-line.qmd
+        - priorities.qmd
+        - feature-selection.qmd
+        - process.qmd
+        - stay-lean.qmd
     - the-organization.qmd
     - staffing.qmd
     - interface-design.qmd
